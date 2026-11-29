@@ -1,0 +1,272 @@
+{
+  "source": "MunaqasatAI Research Desk (https://munaqasatai.com)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "report_url": "https://munaqasatai.com/reports/jordan-tenders-november-2026?lang=en",
+  "period": "November 2026",
+  "month_key": "2026-11",
+  "generated_at_utc": "2026-11-29T20:09:59Z",
+  "headline_metrics": {
+    "total_notices": 1167,
+    "open_pipeline": 721,
+    "non_pharma_rebids_02_plus": 146,
+    "rebid_rate_pct": 16.2,
+    "off_joneps_count": 357,
+    "off_joneps_share_pct": 30.6,
+    "flagship_gt_500k_jod": 256,
+    "mid_market_100k_500k_jod": 365,
+    "addenda_tracked": 694,
+    "awards_indexed": 379
+  },
+  "top_sectors": [
+    {
+      "sector": "Pharmaceuticals & Lab Consumables",
+      "count": 231
+    },
+    {
+      "sector": "General Supplies & Public Services",
+      "count": 127
+    },
+    {
+      "sector": "Buildings & Structural Construction",
+      "count": 118
+    },
+    {
+      "sector": "Roads, Bridges & Highways",
+      "count": 98
+    },
+    {
+      "sector": "Water, Wastewater & Dams",
+      "count": 84
+    },
+    {
+      "sector": "IT Hardware, Servers & Networks",
+      "count": 70
+    },
+    {
+      "sector": "Facility Cleaning & Janitorial",
+      "count": 51
+    },
+    {
+      "sector": "Enterprise Software & Cybersecurity",
+      "count": 38
+    },
+    {
+      "sector": "Medical Devices & Hospital Equipment",
+      "count": 34
+    },
+    {
+      "sector": "Vehicles, Spare Parts & Fleet",
+      "count": 34
+    }
+  ],
+  "top_procuring_authorities": [
+    {
+      "authority": "Ministry of Health (MoH)",
+      "count": 243
+    },
+    {
+      "authority": "Government Procurement Dept (GPD)",
+      "count": 118
+    },
+    {
+      "authority": "Jordan University of Science & Technology (JUST)",
+      "count": 90
+    },
+    {
+      "authority": "Social Security Corporation (SSC)",
+      "count": 77
+    },
+    {
+      "authority": "Yarmouk Water Company",
+      "count": 39
+    },
+    {
+      "authority": "Government Tenders Dept (GTD)",
+      "count": 37
+    },
+    {
+      "authority": "Ministry of Public Works & Housing (MPWH)",
+      "count": 30
+    },
+    {
+      "authority": "Greater Amman Municipality (GAM)",
+      "count": 24
+    },
+    {
+      "authority": "Ministry of Digital Economy & Entrepreneurship (MoDEE)",
+      "count": 19
+    },
+    {
+      "authority": "Jordan University Hospital (JUH)",
+      "count": 18
+    },
+    {
+      "authority": "Arab Potash Company (APC)",
+      "count": 17
+    },
+    {
+      "authority": "University of Jordan (UJ)",
+      "count": 14
+    }
+  ],
+  "rebid_concentration_by_authority": [
+    {
+      "authority": "Government Procurement Dept (GPD)",
+      "rebids": 57,
+      "total": 118,
+      "rate_pct": 48.3
+    },
+    {
+      "authority": "Government Tenders Dept (GTD)",
+      "rebids": 6,
+      "total": 37,
+      "rate_pct": 16.2
+    },
+    {
+      "authority": "Ministry of Digital Economy & Entrepreneurship (MoDEE)",
+      "rebids": 6,
+      "total": 19,
+      "rate_pct": 31.6
+    },
+    {
+      "authority": "Municipality of Balama",
+      "rebids": 6,
+      "total": 8,
+      "rate_pct": 75.0
+    },
+    {
+      "authority": "Ministry of Culture (MoC)",
+      "rebids": 4,
+      "total": 10,
+      "rate_pct": 40.0
+    },
+    {
+      "authority": "Land Transport Regulatory Commission (LTRC)",
+      "rebids": 4,
+      "total": 10,
+      "rate_pct": 40.0
+    },
+    {
+      "authority": "Municipality of Al-Taybeh",
+      "rebids": 4,
+      "total": 7,
+      "rate_pct": 57.1
+    },
+    {
+      "authority": "Energy & Minerals Regulatory Commission (EMRC)",
+      "rebids": 4,
+      "total": 6,
+      "rate_pct": 66.7
+    }
+  ],
+  "rebid_concentration_by_sector": [
+    {
+      "sector": "Facility Cleaning & Janitorial",
+      "rebids": 16,
+      "total": 51,
+      "rate_pct": 31.4
+    },
+    {
+      "sector": "Roads, Bridges & Highways",
+      "rebids": 15,
+      "total": 98,
+      "rate_pct": 15.3
+    },
+    {
+      "sector": "General Supplies & Public Services",
+      "rebids": 11,
+      "total": 127,
+      "rate_pct": 8.7
+    },
+    {
+      "sector": "Buildings & Structural Construction",
+      "rebids": 10,
+      "total": 118,
+      "rate_pct": 8.5
+    },
+    {
+      "sector": "IT Hardware, Servers & Networks",
+      "rebids": 10,
+      "total": 70,
+      "rate_pct": 14.3
+    },
+    {
+      "sector": "Vehicles, Spare Parts & Fleet",
+      "rebids": 10,
+      "total": 34,
+      "rate_pct": 29.4
+    },
+    {
+      "sector": "Catering & Hospitality Services",
+      "rebids": 10,
+      "total": 20,
+      "rate_pct": 50.0
+    },
+    {
+      "sector": "Enterprise Software & Cybersecurity",
+      "rebids": 9,
+      "total": 38,
+      "rate_pct": 23.7
+    }
+  ],
+  "budget_scale_distribution": {
+    ">500k JOD": 256,
+    "100k-500k JOD": 365,
+    "<100k JOD": 496,
+    "Unstated": 50
+  },
+  "booklet_fee_distribution": {
+    "Free (0 JOD)": 48,
+    "1–50 JOD": 218,
+    "51–150 JOD": 160,
+    ">150 JOD": 144,
+    "Per Official BOQ": 597
+  },
+  "qualification_demand_profile": {
+    "GTD Grade 1–2 (Large Works)": 63,
+    "GTD Grade 3–4 (Mid Works)": 88,
+    "GTD Grade 5–6 (Small/Maint)": 11,
+    "JFDA Pharma / Medical": 327,
+    "MoDEE ICT / Software": 134,
+    "JEA Engineering Consultancy": 49
+  },
+  "bid_preparation_windows": {
+    "<= 10 Days (Tight)": 525,
+    "11–20 Days (Standard)": 207,
+    "21+ Days (Extended)": 370
+  },
+  "geographic_distribution": [
+    {
+      "region": "National / Central Ministries",
+      "count": 863
+    },
+    {
+      "region": "Irbid",
+      "count": 76
+    },
+    {
+      "region": "Amman Governorate",
+      "count": 51
+    },
+    {
+      "region": "Mafraq",
+      "count": 33
+    },
+    {
+      "region": "Aqaba",
+      "count": 29
+    },
+    {
+      "region": "Zarqa",
+      "count": 26
+    },
+    {
+      "region": "Balqa",
+      "count": 22
+    },
+    {
+      "region": "Jerash",
+      "count": 14
+    }
+  ]
+}
