@@ -9,5 +9,4 @@ Open CC BY 4.0 datasets, OpenAPI 3.1 discovery specifications, and AI Agent Skil
 - **OpenAPI 3.1 Spec (`openapi.public.json`):** Live public read-only tender feed schema.
 
 ## License & Attribution
-Datasets and reports are licensed under **CC BY 4.0** — free to cite, republish, and analyze with attribution linking to `https://munaqasatai.co
-m`.
+Datasets and reports are licensed under **CC BY 4.0** — free to cite, republish, and analyze with attribution linking to `https://munaqasatai.com`.
